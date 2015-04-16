@@ -9,7 +9,7 @@ I recommend just documenting how the classes and functions you wrote work, so we
 First, download the packages from this page: http://www.glfw.org/download.html
 # 32-bit binaries
 After having the binaries, place the include files in C:/glfw/include and the .lib files in C:/glfw/lib.
-In MSVC, go to your project's Properties -> C/C++ -> Additional Include Directories and insert C:/glfw/include. In Linker -> Additional Library Directories, insert C:/glfw/lib. Then in Linker -> Input, add glfw3.lib; opengl32.lib; to the Additional Dependencies. Finally, move the glf32.dll into your project's folder (or add it as a system-wide seen file) to compile and run the application.
+In MSVC, go to your project's Properties -> C/C++ -> Additional Include Directories and insert C:/glfw/include. In Linker -> Additional Library Directories, insert C:/glfw/lib. Then in Linker -> Input, add glfw3.lib; opengl32.lib; glu32.lib; to the Additional Dependencies. Finally, move the glf32.dll into your project's folder (or add it as a system-wide seen file) to compile and run the application.
 
 ## Setting up FreeGlut on Win32
 In order to develop with OpenGL on Windows, we need access to the OpenGL API. I started using freeglut's extension functions so I recommend installing this one.
